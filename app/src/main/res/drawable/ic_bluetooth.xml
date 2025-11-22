@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bluetooth: B harfi ve bağlantı simgesi (renksiz) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- B harfi (dikey çizgi) -->
+    <item android:top="6dp" android:bottom="6dp" android:left="10dp" android:right="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- B harfi (üst yatay) -->
+    <item android:top="8dp" android:bottom="8dp" android:left="10dp" android:right="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- B harfi (alt yatay) -->
+    <item android:top="16dp" android:bottom="16dp" android:left="10dp" android:right="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- B harfi (orta yatay) -->
+    <item android:top="12dp" android:bottom="12dp" android:left="10dp" android:right="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+</layer-list>

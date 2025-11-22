@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F0F5"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical">
+
+    <!-- Header Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/aero_settings_bg"
+        android:padding="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FloatBox ICS"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Durum: Kontrol ediliyor..."
+            android:textSize="16sp"
+            android:textColor="#34495E"
+            android:layout_gravity="center_horizontal"/>
+    </LinearLayout>
+
+    <!-- Control Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/aero_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kontrol"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btn_start_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overlay'i Başlat"
+            android:textSize="16sp"
+            android:textColor="#2C3E50"
+            android:background="@drawable/aero_button_style"
+            android:layout_marginBottom="12dp"
+            android:minHeight="56dp"/>
+
+        <Button
+            android:id="@+id/btn_stop_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overlay'i Durdur"
+            android:textSize="16sp"
+            android:textColor="#2C3E50"
+            android:background="@drawable/aero_button_style"
+            android:layout_marginBottom="12dp"
+            android:minHeight="56dp"/>
+
+        <CheckBox
+            android:id="@+id/cb_auto_start"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cihaz açılışında otomatik başlat"
+            android:textSize="16sp"
+            android:textColor="#34495E"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <!-- Color Picker Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/aero_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bubble Rengi"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <View
+                android:id="@+id/color_preview"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/aero_button_bg"
+                android:layout_marginEnd="16dp"/>
+
+            <Button
+                android:id="@+id/btn_color_picker"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Renk Seç"
+                android:textSize="16sp"
+                android:textColor="#2C3E50"
+                android:background="@drawable/aero_button_style"
+                android:minHeight="56dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Info Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/aero_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ Bilgi"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overlay'in çalışması için 'Diğer uygulamaların üzerine çizme' izni gereklidir."
+            android:textSize="14sp"
+            android:textColor="#34495E"
+            android:lineSpacingExtra="4dp"/>
+    </LinearLayout>
+
+</LinearLayout>
+</ScrollView>
+

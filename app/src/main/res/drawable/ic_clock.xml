@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Saat: Saat yüzü (renksiz) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Saat yüzü (yuvarlak) -->
+    <item android:top="4dp" android:bottom="4dp" android:left="4dp" android:right="4dp">
+        <shape android:shape="oval">
+            <stroke android:width="3dp" android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Saat akrep (12 yönü) -->
+    <item android:top="6dp" android:bottom="12dp" android:left="10dp" android:right="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Saat yelkovan (3 yönü) -->
+    <item android:top="10dp" android:bottom="10dp" android:left="10dp" android:right="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Merkez nokta -->
+    <item android:top="9dp" android:bottom="9dp" android:left="9dp" android:right="9dp">
+        <shape android:shape="oval">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Saat numaraları (12, 3, 6, 9) -->
+    <item android:top="4dp" android:bottom="6dp" android:left="10dp" android:right="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <item android:top="10dp" android:bottom="10dp" android:left="16dp" android:right="18dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:background="@drawable/aero_menu_bg"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/btn_wifi"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="W"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="WiFi" />
+
+        <TextView
+            android:id="@+id/btn_bt"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="BT"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:contentDescription="Bluetooth" />
+
+        <TextView
+            android:id="@+id/btn_music"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="♪"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:contentDescription="Müzik" />
+
+        <TextView
+            android:id="@+id/btn_camera"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="K"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Kamera" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/btn_sms"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="S"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="SMS" />
+
+        <TextView
+            android:id="@+id/btn_dial"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="T"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Ara" />
+
+        <TextView
+            android:id="@+id/btn_data"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="V"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Mobil Veri" />
+
+        <TextView
+            android:id="@+id/btn_rotation"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="R"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Ekran" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/btn_dnd"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="D"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="DND" />
+
+        <TextView
+            android:id="@+id/btn_browser"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="W"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Tarayıcı" />
+
+        <TextView
+            android:id="@+id/btn_settings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/aero_button_bg"
+            android:gravity="center"
+            android:text="⚙"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:contentDescription="Ayarlar" />
+
+        <View
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+    </LinearLayout>
+</LinearLayout>
+

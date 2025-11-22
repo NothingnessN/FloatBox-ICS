@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kamera: Lens simgesi (renksiz) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Kamera gövdesi (kare) -->
+    <item android:top="4dp" android:bottom="4dp" android:left="4dp" android:right="4dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="3dp" android:color="#000000"/>
+            <corners android:radius="2dp"/>
+        </shape>
+    </item>
+    <!-- Lens (yuvarlak) -->
+    <item android:top="8dp" android:bottom="8dp" android:left="8dp" android:right="8dp">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Lens merkezi -->
+    <item android:top="10dp" android:bottom="10dp" android:left="10dp" android:right="10dp">
+        <shape android:shape="oval">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Flaş (üstte küçük kare) -->
+    <item android:top="6dp" android:bottom="8dp" android:left="14dp" android:right="16dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+</layer-list>

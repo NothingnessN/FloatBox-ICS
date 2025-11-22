@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ekran Döndürme: Dönen ok (renksiz) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dönen ok (yuvarlak ok) -->
+    <item android:top="6dp" android:bottom="6dp" android:left="6dp" android:right="6dp">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Ok ucu (sağ üst) -->
+    <item android:top="8dp" android:bottom="10dp" android:left="14dp" android:right="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Ok gövdesi (çapraz) -->
+    <item android:top="10dp" android:bottom="12dp" android:left="8dp" android:right="12dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mobil Veri: Anten ve sinyal çubukları (renksiz) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Anten (dikey çizgi) -->
+    <item android:top="4dp" android:bottom="12dp" android:left="10dp" android:right="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <!-- Sinyal çubukları (sağda) -->
+    <item android:top="12dp" android:bottom="14dp" android:left="14dp" android:right="16dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <item android:top="10dp" android:bottom="14dp" android:left="16dp" android:right="18dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <item android:top="8dp" android:bottom="14dp" android:left="18dp" android:right="20dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <item android:top="6dp" android:bottom="14dp" android:left="20dp" android:right="22dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,59 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.floatboxics.nothingnessn">
+    <!-- Gerekli izinler -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+
+    <!-- ICS (API 15) için AndroidX kütüphanelerini override et -->
+    <!-- Tüm AndroidX kütüphaneleri minSdk 19 gerektiriyor, override ile zorluyoruz -->
+    <uses-sdk
+        android:minSdkVersion="15"
+        tools:overrideLibrary="androidx.fragment,androidx.activity,androidx.lifecycle,androidx.lifecycle.livedata,androidx.lifecycle.livedata.core.ktx,androidx.core,androidx.window,androidx.window.java,androidx.annotation" />
+
+    <application
+        android:label="FloatBox ICS"
+        android:name=".MainApplication"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@android:style/Theme.DeviceDefault.Light">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        
+        <!-- Overlay Service -->
+        <service 
+            android:name=".OverlayService" 
+            android:exported="false"/>
+        
+        <!-- Boot Receiver -->
+        <receiver android:name=".BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        
+        <!-- Settings Activity -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="true"
+            android:label="FloatBox Ayarları"
+            android:theme="@android:style/Theme.DeviceDefault.Light"/>
+    </application>
+</manifest>
